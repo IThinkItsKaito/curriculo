@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Davi Moreira | Portfólio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0f0f14;
+      --card: #161622;
+      --primary: #6cf2c2;
+      --text: #e6e6eb;
+      --muted: #a0a0b5;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(180deg, #0f0f14, #0b0b10);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 80px 20px 60px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      font-weight: 700;
+    }
+
+    header span {
+      color: var(--primary);
+    }
+
+    header p {
+      max-width: 700px;
+      margin: 20px auto 0;
+      color: var(--muted);
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 0 20px 80px;
+    }
+
+    section {
+      margin-bottom: 70px;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 25px;
+      position: relative;
+    }
+
+    h2::after {
+      content: "";
+      width: 60px;
+      height: 4px;
+      background: var(--primary);
+      display: block;
+      margin-top: 10px;
+      border-radius: 2px;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 18px;
+      padding: 25px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    ul li {
+      margin-bottom: 10px;
+      color: var(--muted);
+    }
+
+    ul li::before {
+      content: "✔";
+      color: var(--primary);
+      margin-right: 10px;
+    }
+
+    .tools li::before {
+      content: "🛠";
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+    }
+
+    .info-box {
+      background: linear-gradient(145deg, #1b1b2b, #12121c);
+      padding: 20px;
+      border-radius: 14px;
+      transition: transform 0.3s ease;
+    }
+
+    .info-box:hover {
+      transform: translateY(-5px);
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      background: #0b0b10;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Davi <span>Moreira</span></h1>
+    <p>Criador de Conteúdo • Editor de Vídeos • Social Media em formação</p>
+    <p>📞 +55 (33) 99707-6443 • ✉️ moreiradaviferreira@email.com</p>
+  </header>
+
+  <main class="container">
+
+    <section>
+      <h2>Sobre mim</h2>
+      <div class="card">
+        <p>Tenho experiência prática com criação de conteúdo para redes sociais, com foco em vídeos curtos. Trabalho com edição, adaptação a tendências, escrita de legendas e organização de postagens. Busco evoluir constantemente na área de marketing digital e social media.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Habilidades</h2>
+      <div class="card grid">
+        <ul>
+          <li>Criação de conteúdo para redes sociais</li>
+          <li>Edição de vídeos curtos</li>
+          <li>Escrita de legendas criativas</li>
+          <li>Organização de calendário</li>
+          <li>Acompanhamento de tendências</li>
+        </ul>
+        <ul>
+          <li>Noção de engajamento e retenção</li>
+          <li>Comunicação clara</li>
+          <li>Trabalho em equipe</li>
+          <li>Criatividade</li>
+          <li>Responsabilidade</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Ferramentas</h2>
+      <div class="card grid">
+        <ul class="tools">
+          <li>CapCut</li>
+          <li>Adobe Premiere Pro</li>
+          <li>DaVinci Resolve</li>
+          <li>TikTok Studio</li>
+        </ul>
+        <ul class="tools">
+          <li>YouTube Studio</li>
+          <li>Google Drive</li>
+          <li>Canva</li>
+          <li>Photoshop</li>
+          <li>Krita</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Experiência</h2>
+      <div class="card">
+        <h3>Criador de Conteúdo e Editor de Vídeos</h3>
+        <p><strong>Projetos Pessoais</strong> (2018 - 2026)</p>
+        <ul>
+          <li>Criação e edição de vídeos para redes sociais</li>
+          <li>Conteúdos focados em entretenimento e engajamento</li>
+          <li>Cortes dinâmicos, legendas e efeitos sonoros</li>
+          <li>Adaptação para formatos e tendências</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Formação & Informações</h2>
+      <div class="info-grid">
+        <div class="info-box">
+          <strong>Formação</strong>
+          <p>Ensino Fundamental Completo<br>Cursando Ensino Médio</p>
+        </div>
+        <div class="info-box">
+          <strong>Idade</strong>
+          <p>16 anos</p>
+        </div>
+        <div class="info-box">
+          <strong>Disponibilidade</strong>
+          <p>Estágio</p>
+        </div>
+        <div class="info-box">
+          <strong>Interesses</strong>
+          <p>Marketing Digital<br>Social Media</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 • Davi Moreira • Portfólio Pessoal</p>
+  </footer>
+
+  <script>
+    // Animação simples de entrada
+    const sections = document.querySelectorAll('section');
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = 1;
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, { threshold: 0.1 });
+
+    sections.forEach(sec => {
+      sec.style.opacity = 0;
+      sec.style.transform = 'translateY(40px)';
+      sec.style.transition = '0.6s ease';
+      observer.observe(sec);
+    });
+  </script>
+
+</body>
+</html>
